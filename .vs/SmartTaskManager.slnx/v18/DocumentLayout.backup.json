@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAD2300-3AF7-941F-E2C5-B6DB3A625233}|SmartTask.Core\\SmartTask.Core.csproj|c:\\users\\ak123742\\desktop\\.net\\smarttaskmanager\\smarttask.core\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEAD2300-3AF7-941F-E2C5-B6DB3A625233}|SmartTask.Core\\SmartTask.Core.csproj|solutionrelative:smarttask.core\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAD2300-3AF7-941F-E2C5-B6DB3A625233}|SmartTask.Core\\SmartTask.Core.csproj|c:\\users\\ak123742\\desktop\\.net\\smarttaskmanager\\smarttask.core\\models\\personaltask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEAD2300-3AF7-941F-E2C5-B6DB3A625233}|SmartTask.Core\\SmartTask.Core.csproj|solutionrelative:smarttask.core\\models\\personaltask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAD2300-3AF7-941F-E2C5-B6DB3A625233}|SmartTask.Core\\SmartTask.Core.csproj|c:\\users\\ak123742\\desktop\\.net\\smarttaskmanager\\smarttask.core\\data\\filehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEAD2300-3AF7-941F-E2C5-B6DB3A625233}|SmartTask.Core\\SmartTask.Core.csproj|solutionrelative:smarttask.core\\data\\filehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76936BF9-FF26-28E4-ADC3-92211F926436}|SmartTask.ConsoleApp\\SmartTask.ConsoleApp.csproj|c:\\users\\ak123742\\desktop\\.net\\smarttaskmanager\\smarttask.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76936BF9-FF26-28E4-ADC3-92211F926436}|SmartTask.ConsoleApp\\SmartTask.ConsoleApp.csproj|solutionrelative:smarttask.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76936BF9-FF26-28E4-ADC3-92211F926436}|SmartTask.ConsoleApp\\SmartTask.ConsoleApp.csproj|c:\\users\\ak123742\\desktop\\.net\\smarttaskmanager\\smarttask.consoleapp\\tasks.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{76936BF9-FF26-28E4-ADC3-92211F926436}|SmartTask.ConsoleApp\\SmartTask.ConsoleApp.csproj|solutionrelative:smarttask.consoleapp\\tasks.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "tasks.json",
+              "DocumentMoniker": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.ConsoleApp\\tasks.json",
+              "RelativeDocumentMoniker": "SmartTask.ConsoleApp\\tasks.json",
+              "ToolTip": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.ConsoleApp\\tasks.json",
+              "RelativeToolTip": "SmartTask.ConsoleApp\\tasks.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-31T13:36:02.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileHandler.cs",
+              "DocumentMoniker": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.Core\\Data\\FileHandler.cs",
+              "RelativeDocumentMoniker": "SmartTask.Core\\Data\\FileHandler.cs",
+              "ToolTip": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.Core\\Data\\FileHandler.cs",
+              "RelativeToolTip": "SmartTask.Core\\Data\\FileHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAowAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:33:48.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.Core\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "SmartTask.Core\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.Core\\Models\\TaskItem.cs",
+              "RelativeToolTip": "SmartTask.Core\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAUwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:49:44.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersonalTask.cs",
+              "DocumentMoniker": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.Core\\Models\\PersonalTask.cs",
+              "RelativeDocumentMoniker": "SmartTask.Core\\Models\\PersonalTask.cs",
+              "ToolTip": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.Core\\Models\\PersonalTask.cs",
+              "RelativeToolTip": "SmartTask.Core\\Models\\PersonalTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:49:36.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "SmartTask.ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\AK123742\\Desktop\\.NET\\SmartTaskManager\\SmartTask.ConsoleApp\\Program.cs",
+              "RelativeToolTip": "SmartTask.ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T06:37:31.252Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

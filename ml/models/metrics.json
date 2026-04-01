@@ -1,0 +1,30 @@
+{
+  "regression": {
+    "linear": {
+      "MAE": 26.009398095416447,
+      "RMSE": 32.6565735767085
+    },
+    "random_forest": {
+      "MAE": 53.7611111111111,
+      "RMSE": 54.11269848230669
+    },
+    "n_train": 11,
+    "n_test": 3
+  },
+  "classification": {
+    "logistic": {
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "random_forest": {
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "n_train": 11,
+    "n_test": 3
+  }
+}

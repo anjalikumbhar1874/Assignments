@@ -1,0 +1,37 @@
+﻿ML folder
+=======
+
+This folder contains simple utilities for preparing ML datasets from the SmartTask application data.
+
+Files
+- `json_to_csv.py` - Convert `tasks.json` into a CSV dataset suitable for training.
+
+Usage
+1. From repository root run:
+
+   ```
+   python ml/json_to_csv.py
+   ```
+
+   This will attempt to read `SmartTask.ConsoleApp/tasks.json` (relative to the repo root) and write `ml/dataset.csv`.
+
+2. Or specify explicit paths:
+
+   ```
+   python ml/json_to_csv.py --input C:\path\to\tasks.json --output ml\dataset.csv
+   ```
+
+CSV columns produced
+- Id
+- Title
+- TaskCategory
+- EstimatedDuration (minutes)
+- ActualDuration (minutes)
+- CompletionStatus (0/1)
+- Priority
+- DayOfWeekCreated (e.g., Monday)
+- Delay (days)
+
+Notes
+- The script uses only the fields needed for ML training. It tolerates missing fields and outputs empty cells for null values.
+- If you need a different format (Parquet, additional features), I can extend the script (e.g., add text preprocessing for `Description`).

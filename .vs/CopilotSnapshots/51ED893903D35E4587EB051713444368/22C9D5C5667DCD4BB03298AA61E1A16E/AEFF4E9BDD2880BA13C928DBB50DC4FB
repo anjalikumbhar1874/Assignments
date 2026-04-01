@@ -1,0 +1,30 @@
+﻿using System;
+using System.IO;
+using System.Text.Json;
+using SmartTask.Core.Models;
+
+namespace SmartTask.Core.Data;
+
+public static class FileHandler
+{
+    // Store the tasks.json next to the running executable (AppContext.BaseDirectory)
+    private static string FilePath = Path.Combine(AppContext.BaseDirectory, "tasks.json");
+
+    // Expose the path for debugging
+    public static string GetFilePath() => FilePath;
+    public static async Task SaveTasksAsync(List<TaskItem> tasks)
+    {
+        var options = new JsonSerializerOptions { WriteIndented = true };
+        var json = JsonSerializer.Serialize(tasks, options);
+        await File.WriteAllTextAsync(FilePath, json);
+    }
+
+    public static async Task<List<TaskItem>> LoadTasksAsync()
+    {
+        if (!File.Exists(FilePath)) return new List<TaskItem>();
+        var json = await File.ReadAllTextAsync(FilePath);
+        // Note: For simplicity, we assume WorkTasks here. In a real app, 
+        // you'd use a custom JsonConverter for polymorphic types.
+        return JsonSerializer.Deserialize<List<WorkTask>>(json)?.Cast<TaskItem>().ToList() ?? new List<TaskItem>();
+    }
+}

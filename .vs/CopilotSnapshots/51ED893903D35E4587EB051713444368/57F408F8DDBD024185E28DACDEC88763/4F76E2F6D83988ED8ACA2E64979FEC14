@@ -1,0 +1,140 @@
+﻿using SmartTask.Core.Models;
+using SmartTask.Core.Services;
+using SmartTask.Core.Exceptions;
+using System.Globalization;
+
+ITaskManager manager = new UserTaskManager();
+
+// Load existing tasks from the JSON file at startup
+await manager.LoadDataAsync();
+
+while (true)
+{
+    Console.WriteLine("\n==============================");
+    Console.WriteLine("    SMARTTASK MANAGER UI");
+    Console.WriteLine("==============================");
+    Console.WriteLine("1. Add New Task");
+    Console.WriteLine("2. List All Tasks");
+    Console.WriteLine("3. Delete Task by ID");
+    Console.WriteLine("4. Mark task as complete give its ID");
+    Console.WriteLine("5. Exit & Save");
+
+    var input = Console.ReadLine();
+
+    try
+    {
+        switch (input)
+        {
+            case "1":
+                Console.WriteLine("\n--- Adding New Task ---");
+
+                //1. Task Type Selection
+                Console.Write("Select Task Type (1. Personal, 2. Work): ");
+                string typeChoice = Console.ReadLine() ?? "1";
+
+                // 2. Title & Description
+                Console.Write("Enter Title: ");
+                string title = Console.ReadLine() ?? "";
+
+                Console.Write("Enter Description: ");
+                string description = Console.ReadLine() ?? "";
+
+                // 3. Category
+                Console.Write("Enter Category: ");
+                string category = Console.ReadLine() ?? "General";
+
+                // 4. Due Date
+                Console.Write("Enter Due Date (yyyy-mm-dd): ");
+                if (!DateTime.TryParse(Console.ReadLine(), out DateTime dueDate))
+                {
+                    dueDate = DateTime.Now.AddDays(1);
+                }
+
+                // 5. Creation (Initializes IsCompleted as false by default)
+                TaskItem newTask = typeChoice == "2" ? new PersonalTask() : new WorkTask();
+                newTask.Title = title;
+                newTask.Description = description;
+                newTask.Category = category;
+                newTask.DueDate = dueDate;
+                newTask.IsCompleted = false;
+
+                manager.AddTask(newTask);
+                await manager.SaveDataAsync();
+                Console.WriteLine("Task added successfully!");
+                break;
+
+            case "2":
+                // List All (Including Description and Status)
+                var tasks = manager.GetAllTasks();
+                Console.WriteLine($"\n{"ID",-3} | {"Title",-15} | {"Status",-10} | {"Due Date",-10}");
+                foreach (var t in tasks)
+                {
+                    string status = t.IsCompleted ? "[DONE]" : "[PENDING]";
+                    Console.WriteLine($"{t.Id,-3} | {t.Title,-15} | {status,-10} | {t.DueDate.ToShortDateString()}");
+                }
+                break;
+
+            case "3": // Delete Task by ID
+                Console.Write("\nEnter Task ID to delete: ");
+                if (int.TryParse(Console.ReadLine(), out int deleteId))
+                {
+                    try
+                    {
+                        manager.DeleteTask(deleteId);
+                        await manager.SaveDataAsync();
+                        Console.WriteLine($"Task {deleteId} deleted successfully.");
+                    }
+                    catch (TaskNotFoundException)
+                    {
+                        Console.WriteLine($"Task with ID {deleteId} not found.");
+                    }
+                }
+                else
+                {
+                    Console.WriteLine("Invalid Task ID.");
+                }
+                break;
+
+            case "4": // NEW: Mark Task Complete
+                Console.Write("\nEnter Task ID to mark as Complete: ");
+                if (int.TryParse(Console.ReadLine(), out int completeId))
+                {
+                    // Logic: Find the task in the list
+                    var taskToComplete = manager.GetAllTasks().FirstOrDefault(t => t.Id == completeId);
+
+                    if (taskToComplete != null)
+                    {
+                        taskToComplete.MarkComplete(); // Calls the method from TaskItem.cs
+                        await manager.SaveDataAsync(); // Save the updated status to JSON
+                        Console.WriteLine($"Task {completeId} is now marked as Completed!");
+                    }
+                    else
+                    {
+                        Console.WriteLine("Task ID not found.");
+                    }
+                }
+                break;
+
+            case "5": // Exit & Save
+                try
+                {
+                    await manager.SaveDataAsync();
+                    Console.WriteLine("Data saved. Exiting application.");
+                }
+                catch (Exception saveEx)
+                {
+                    Console.WriteLine($"Error saving data before exit: {saveEx.Message}");
+                }
+                return;
+
+            default:
+                Console.WriteLine("Invalid selection. Please try again.");
+                break;
+        }
+    }
+    catch (Exception ex)
+    {
+        // Session 3: Custom Exception Handling
+        Console.WriteLine($"\n[ERROR] {ex.Message}");
+    }
+}

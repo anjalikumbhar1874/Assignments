@@ -1,0 +1,38 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using SmartTask.Core.Models;
+using SmartTask.Core.Services;
+
+namespace SmartTask.WebApi.Controllers;
+
+[ApiController]
+[Route("api/[controller]")]
+public class TasksController : ControllerBase
+{
+    private readonly ITaskManager _manager;
+
+    public TasksController(ITaskManager manager) => _manager = manager;
+
+    [HttpGet]
+    public IActionResult Get() => Ok(_manager.GetAllTasks());
+
+    [HttpPost]
+    public IActionResult Post([FromBody] WorkTask task)
+    {
+        _manager.AddTask(task);
+        return CreatedAtAction(nameof(Get), new { id = task.Id }, task);
+    }
+
+    [HttpDelete("{id}")]
+    public IActionResult Delete(int id)
+    {
+        try
+        {
+            _manager.DeleteTask(id);
+            return NoContent();
+        }
+        catch
+        {
+            return NotFound();
+        }
+    }
+}

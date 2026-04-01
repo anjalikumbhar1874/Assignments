@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SmartTask.ConsoleApp/SmartTask.ConsoleApp.csproj" />
+  <Project Path="SmartTask.Core/SmartTask.Core.csproj" />
+  <Project Path="SmartTask.WebApi/SmartTask.WebApi.csproj" />
+</Solution>

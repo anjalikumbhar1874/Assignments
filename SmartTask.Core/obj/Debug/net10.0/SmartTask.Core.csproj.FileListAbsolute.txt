@@ -1,0 +1,11 @@
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\obj\Debug\net10.0\SmartTask.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\obj\Debug\net10.0\SmartTask.Core.AssemblyInfoInputs.cache
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\obj\Debug\net10.0\SmartTask.Core.AssemblyInfo.cs
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\obj\Debug\net10.0\SmartTask.Core.csproj.CoreCompileInputs.cache
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\bin\Debug\net10.0\SmartTask.Core.deps.json
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\bin\Debug\net10.0\SmartTask.Core.dll
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\bin\Debug\net10.0\SmartTask.Core.pdb
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\obj\Debug\net10.0\SmartTask.Core.dll
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\obj\Debug\net10.0\refint\SmartTask.Core.dll
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\obj\Debug\net10.0\SmartTask.Core.pdb
+C:\Users\AK123742\Desktop\.NET\SmartTaskManager\SmartTask.Core\obj\Debug\net10.0\ref\SmartTask.Core.dll
